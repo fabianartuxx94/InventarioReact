@@ -1,0 +1,71 @@
+.inventario-container {
+  padding: 20px;
+  background: #f5f7fa;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.title {
+  font-size: 24px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+.form-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+.table-container {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+.data-table th,
+.data-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+.data-table tbody tr:nth-child(odd) {
+  background: #f9f9f9;
+}
+.BntMenu,
+.btn-refresh,
+.btn-delete,
+.btnAccion,
+.edit-button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: 700;
+}
+.BntMenu {
+  background: #0db7f2;
+}
+.btn-refresh {
+  background: #3498db;
+}
+.edit-button {
+  background: #ff9800;
+}
+.btn-delete {
+  background: #e74c3c;
+}
+.status-sin-stock {
+  background: #ffdddd !important;
+}
+.status-bajo-stock {
+  background: #ffcc99 !important;
+}
+.status-normal {
+  background: #ddffdd !important;
+}
